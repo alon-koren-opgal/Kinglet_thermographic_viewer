@@ -1,0 +1,11 @@
+# Data files (large .mat captures)
+*.fig
+offset/
+NUC/
+old/
+ref/
+grab calibration data*/
+
+# MATLAB autosave
+*.asv
+*.autosave
